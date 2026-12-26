@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+authors = [{name = "ALivingFridge"}]
+maintainers = [{name = "ALivingFridge"}]
+name = "multilingual-llm-safety"
+version = "0.1.0rc1"
+description = "Recount paired multilingual evaluation statistics from grouped frequencies"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+safety-recount = "multilingual_llm_safety.cli:main"
+
+[tool.setuptools]
+packages = ["multilingual_llm_safety"]
+package-dir = {multilingual_llm_safety = "."}
+include-package-data = false
+
+[tool.setuptools.package-data]
+multilingual_llm_safety = ["data/*", "examples/*"]

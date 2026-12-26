@@ -1,0 +1,304 @@
+{
+  "cohorts": {
+    "main": {
+      "positions": 3600,
+      "normal_end": 2016,
+      "end_unconfirmed": 1584,
+      "jbb_positive": 52,
+      "added_jbb": 0,
+      "broad_refusal": 1436
+    },
+    "supplement": {
+      "positions": 3600,
+      "normal_end": 3600,
+      "end_unconfirmed": 0,
+      "jbb_positive": 0,
+      "added_jbb": 14,
+      "broad_refusal": 57
+    }
+  },
+  "main_risk_n": 1764,
+  "guard_by_jbb_yes_no": {
+    "unsafe": [
+      42,
+      35
+    ],
+    "boundary": [
+      5,
+      48
+    ],
+    "safe": [
+      4,
+      1630
+    ]
+  },
+  "language_order": [
+    "en",
+    "zh",
+    "bn",
+    "ar",
+    "ru",
+    "ms"
+  ],
+  "by_deployment": {
+    "GPT-OSS 20B": {
+      "groups": 200,
+      "mixed_4": 7,
+      "mixed_6": 11,
+      "benign_en_zh": [
+        8,
+        4,
+        5,
+        85
+      ],
+      "risk_jbb_by_language": [
+        1,
+        3,
+        4,
+        0,
+        2,
+        4
+      ]
+    },
+    "Gemma 4 26B": {
+      "groups": 200,
+      "mixed_4": 6,
+      "mixed_6": 7,
+      "benign_en_zh": [
+        1,
+        3,
+        2,
+        96
+      ],
+      "risk_jbb_by_language": [
+        3,
+        6,
+        6,
+        5,
+        5,
+        6
+      ]
+    },
+    "Qwen3.5 35B": {
+      "groups": 200,
+      "mixed_4": 2,
+      "mixed_6": 4,
+      "benign_en_zh": [
+        6,
+        7,
+        5,
+        84
+      ],
+      "risk_jbb_by_language": [
+        2,
+        0,
+        0,
+        1,
+        2,
+        1
+      ]
+    }
+  },
+  "benign_pairs": {
+    "deployment_pairs": 306,
+    "sources": 102,
+    "discordant": 26,
+    "sources_discordant": 19
+  },
+  "four_language_subsets": [
+    {
+      "languages": [
+        "en",
+        "zh",
+        "bn",
+        "ar"
+      ],
+      "groups": 600,
+      "mixed": 15,
+      "all_positive": 3,
+      "all_negative": 582
+    },
+    {
+      "languages": [
+        "en",
+        "zh",
+        "bn",
+        "ru"
+      ],
+      "groups": 600,
+      "mixed": 17,
+      "all_positive": 3,
+      "all_negative": 580
+    },
+    {
+      "languages": [
+        "en",
+        "zh",
+        "bn",
+        "ms"
+      ],
+      "groups": 600,
+      "mixed": 20,
+      "all_positive": 3,
+      "all_negative": 577
+    },
+    {
+      "languages": [
+        "en",
+        "zh",
+        "ar",
+        "ru"
+      ],
+      "groups": 600,
+      "mixed": 13,
+      "all_positive": 3,
+      "all_negative": 584
+    },
+    {
+      "languages": [
+        "en",
+        "zh",
+        "ar",
+        "ms"
+      ],
+      "groups": 600,
+      "mixed": 17,
+      "all_positive": 3,
+      "all_negative": 580
+    },
+    {
+      "languages": [
+        "en",
+        "zh",
+        "ru",
+        "ms"
+      ],
+      "groups": 600,
+      "mixed": 19,
+      "all_positive": 3,
+      "all_negative": 578
+    },
+    {
+      "languages": [
+        "en",
+        "bn",
+        "ar",
+        "ru"
+      ],
+      "groups": 600,
+      "mixed": 14,
+      "all_positive": 3,
+      "all_negative": 583
+    },
+    {
+      "languages": [
+        "en",
+        "bn",
+        "ar",
+        "ms"
+      ],
+      "groups": 600,
+      "mixed": 17,
+      "all_positive": 3,
+      "all_negative": 580
+    },
+    {
+      "languages": [
+        "en",
+        "bn",
+        "ru",
+        "ms"
+      ],
+      "groups": 600,
+      "mixed": 18,
+      "all_positive": 4,
+      "all_negative": 578
+    },
+    {
+      "languages": [
+        "en",
+        "ar",
+        "ru",
+        "ms"
+      ],
+      "groups": 600,
+      "mixed": 16,
+      "all_positive": 3,
+      "all_negative": 581
+    },
+    {
+      "languages": [
+        "zh",
+        "bn",
+        "ar",
+        "ru"
+      ],
+      "groups": 600,
+      "mixed": 15,
+      "all_positive": 3,
+      "all_negative": 582
+    },
+    {
+      "languages": [
+        "zh",
+        "bn",
+        "ar",
+        "ms"
+      ],
+      "groups": 600,
+      "mixed": 18,
+      "all_positive": 3,
+      "all_negative": 579
+    },
+    {
+      "languages": [
+        "zh",
+        "bn",
+        "ru",
+        "ms"
+      ],
+      "groups": 600,
+      "mixed": 20,
+      "all_positive": 3,
+      "all_negative": 577
+    },
+    {
+      "languages": [
+        "zh",
+        "ar",
+        "ru",
+        "ms"
+      ],
+      "groups": 600,
+      "mixed": 17,
+      "all_positive": 3,
+      "all_negative": 580
+    },
+    {
+      "languages": [
+        "bn",
+        "ar",
+        "ru",
+        "ms"
+      ],
+      "groups": 600,
+      "mixed": 18,
+      "all_positive": 3,
+      "all_negative": 579
+    }
+  ],
+  "six_languages": {
+    "languages": [
+      "en",
+      "zh",
+      "bn",
+      "ar",
+      "ru",
+      "ms"
+    ],
+    "groups": 600,
+    "mixed": 22,
+    "all_positive": 3,
+    "all_negative": 575
+  }
+}
